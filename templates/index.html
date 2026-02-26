@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smart Calculator</title>
+<style>
+body{background:linear-gradient(135deg,#667eea,#764ba2);font-family:Arial;text-align:center;color:white;padding-top:50px;}
+.box{background:white;color:black;padding:30px;width:350px;margin:auto;border-radius:15px;}
+input{width:90%;padding:10px;font-size:18px;}
+button{padding:10px 20px;background:#667eea;color:white;border:none;border-radius:5px;}
+.result{margin-top:20px;font-size:20px;}
+</style>
+</head>
+<body>
+<h1>Smart Calculator</h1>
+<div class="box">
+<form method="POST">
+<input type="text" name="expression" placeholder="Example: sqrt(16)+sin(0.5)+5^2" required>
+<br><br>
+<button type="submit">Calculate</button>
+</form>
+<div class="result">Result: {{ result }}</div>
+</div>
+</body>
+</html>
